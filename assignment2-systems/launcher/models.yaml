@@ -1,0 +1,37 @@
+context_len: &context 512
+
+small:
+  d_model: 768
+  d_ff: 3072
+  num_layers: 12
+  num_heads: 12
+  context_len: *context
+medium:
+  d_model: 1024
+  d_ff: 4096
+  num_layers: 24
+  num_heads: 16
+  context_len: *context
+large:
+  d_model: 1280
+  d_ff: 5120
+  num_layers: 36
+  num_heads: 20
+  context_len: *context
+xl:
+  d_model: 2560
+  d_ff: 10240
+  num_layers: 32
+  num_heads: 32
+  context_len: *context
+tenb:
+  d_model: 4608
+  d_ff: 12288
+  num_layers: 50
+  num_heads: 36
+  context_len: *context
+train:
+  vocab_size: 10000
+  batch_size: 2
+  grad_clip: 4
+  dtype: bfloat16
